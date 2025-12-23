@@ -1,0 +1,9 @@
+<div style="background: linear-gradient(90deg, #232526 0%, #414345 100%); padding: 20px; border-radius: 12px; margin-bottom: 20px; box-shadow: 0 8px 20px rgba(0,0,0,0.15); color: white;"> <h1 style="margin: 0; font-size: 1.8em; text-shadow: 0 2px 4px rgba(0,0,0,0.3);">🗑️ GIGO (Garbage In, Garbage Out)</h1> <p style="margin: 5px 0 0 0; font-style: italic; opacity: 0.9;">"Déchets en entrée, déchets en sortie."</p> </div>
+
+<div style="padding: 20px; border: 1px solid #E0E0E0; border-radius: 10px; background: #FFFFFF; color: #333;">
+
+<h3 style="color: #232526; margin-top: 0; border-bottom: 2px solid #F0F0F0; padding-bottom: 5px;">Définition</h3> <p style="text-align: justify;"> <strong>GIGO</strong> est un principe fondamental en informatique et en statistiques qui stipule que la qualité du résultat d'un système (Output) est intrinsèquement limitée par la qualité des données fournies (Input). </p>
+
+<div style="margin-top: 20px; display: flex; align-items: center; gap: 15px; background: #FFEBEE; padding: 15px; border-radius: 8px; border-left: 5px solid #D32F2F;"> <div style="font-size: 2.5em;">⚠️</div> <div> <strong style="color: #D32F2F;">L'Illusion de la Sophistication</strong> <p style="margin: 5px 0 0 0; font-size: 0.95em;"> Même l'algorithme d'IA le plus puissant du monde (ex: GPT-4), s'il est entraîné sur des données fausses, biaisées ou incomplètes, produira des résultats faux avec une <strong>grande confiance</strong>. C'est le piège principal de la culture Data-Driven.</p> </div> </div>
+
+<h3 style="color: #232526; margin-top: 20px; border-bottom: 2px solid #F0F0F0; padding-bottom: 5px;">Exemple Concret</h3> <ul> <li><strong>Input (Garbage) :</strong> Une base de données clients avec des adresses email mal formatées et des doublons.</li> <li><strong>Processus :</strong> Campagne Marketing automatisée coûteuse.</li> <li><strong>Output (Garbage) :</strong> Taux de rebond de 90%, argent perdu, domaine blacklisté.</li> </ul> </div>

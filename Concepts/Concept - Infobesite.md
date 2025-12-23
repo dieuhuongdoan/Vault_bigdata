@@ -1,0 +1,11 @@
+<div style="background: linear-gradient(90deg, #8E44AD 0%, #C0392B 100%); padding: 20px; border-radius: 12px; margin-bottom: 20px; box-shadow: 0 8px 20px rgba(0,0,0,0.15); color: white;"> <h1 style="margin: 0; font-size: 1.8em; text-shadow: 0 2px 4px rgba(0,0,0,0.3);">🤯 L'Infobésité (Information Overload)</h1> <p style="margin: 5px 0 0 0; font-style: italic; opacity: 0.9;">Quand le trop-plein d'information tue la décision.</p> </div>
+
+<div style="padding: 20px; border: 1px solid #E0E0E0; border-radius: 10px; background: #FFFFFF; color: #333;">
+
+<h3 style="color: #1A376F; margin-top: 0; border-bottom: 2px solid #F0F0F0; padding-bottom: 5px;">Définition</h3> <p style="text-align: justify;"> L'<strong>Infobésité</strong> (néologisme formé d'<em>information</em> et <em>obésité</em>) désigne l'état pathologique d'une organisation ou d'un individu submergé par une quantité d'informations supérieure à sa capacité de traitement. </p>
+
+<div style="display: flex; gap: 15px; margin: 20px 0;"> <div style="flex: 1; background: #FFF5F5; padding: 15px; border-radius: 8px; border-left: 4px solid #C0392B;"> <strong style="color: #C0392B;">🚨 Les Symptômes</strong> <ul style="margin-top: 10px; font-size: 0.9em;"> <li><strong>Paralysie :</strong> Incapacité à décider ("Analysis Paralysis").</li> <li><strong>Stress :</strong> Sentiment constant d'urgence et de retard.</li> <li><strong>Perte de sens :</strong> Difficulté à distinguer le "bruit" du "signal".</li> </ul> </div> <div style="flex: 1; background: #E8F8F5; padding: 15px; border-radius: 8px; border-left: 4px solid #27AE60;"> <strong style="color: #27AE60;">🛡️ L'Antidote</strong> <ul style="margin-top: 10px; font-size: 0.9em;"> <li><strong>Filtrage :</strong> Mise en place de KPIs stricts.</li> <li><strong>Synthèse :</strong> Tableaux de bord visuels (Dataviz).</li> <li><strong>Automatisation :</strong> IA pour trier les données entrantes.</li> </ul> </div> </div>
+
+<p style="font-size: 0.95em; color: #555; font-style: italic;"> "A wealth of information creates a poverty of attention." — Herbert Simon (Prix Nobel d'Économie) </p>
+
+</div>

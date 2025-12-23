@@ -1,0 +1,9 @@
+<div style="background: linear-gradient(90deg, #f12711 0%, #f5af19 100%); padding: 20px; border-radius: 12px; margin-bottom: 20px; box-shadow: 0 8px 20px rgba(0,0,0,0.15); color: white;"> <h1 style="margin: 0; font-size: 1.8em; text-shadow: 0 2px 4px rgba(0,0,0,0.3);">📉 MCO (Moindres Carrés Ordinaires)</h1> <p style="margin: 5px 0 0 0; font-style: italic; opacity: 0.9;">Ordinary Least Squares (OLS)</p> </div>
+
+<div style="padding: 20px; border: 1px solid #E0E0E0; border-radius: 10px; background: #FFFFFF; color: #333;">
+
+<h3 style="color: #E65100; margin-top: 0; border-bottom: 2px solid #F0F0F0; padding-bottom: 5px;">Définition</h3> <p style="text-align: justify;"> La méthode des <strong>Moindres Carrés Ordinaires (MCO)</strong> est la technique la plus courante pour estimer les paramètres d'un modèle de régression linéaire. Son objectif est de trouver la droite qui passe "au plus près" de tous les points du nuage.</p>
+
+<div style="display: flex; align-items: center; gap: 20px; margin-top: 20px; background: #FFF3E0; padding: 15px; border-radius: 8px;"> <div style="font-size: 2.5em;">🎯</div> <div> <strong style="color: #E65100;">Le Principe Mathématique</strong> <p style="margin: 5px 0 0 0;"> Minimiser la somme des carrés des écarts (résidus) entre les valeurs observées ($Y_i$) et les valeurs prédites ($\hat{Y}_i$). </p> <p style="font-family: 'Times New Roman'; font-size: 1.2em; text-align: center; margin-top: 10px; font-weight: bold; color: #BF360C;"> $\min \sum_{i=1}^{n} (Y_i - \hat{Y}_i)^2$ </p> </div> </div>
+
+<p style="margin-top: 15px; font-size: 0.9em; color: #666;"> <em>Pourquoi les carrés ?</em> Pour pénaliser fortement les grandes erreurs et éviter que les erreurs positives et négatives ne s'annulent. </p> </div>

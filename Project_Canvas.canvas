@@ -1,0 +1,27 @@
+{
+	"nodes":[
+		{"id":"c028961cd8262212","type":"text","text":"# 2. Cadre théorique (DIKW)\nLe modèle DIKW (Data, Information, Knowledge, Wisdom) fournit une grille de lecture permettant de comprendre comment la donnée brute peut être transformée progressivement en connaissance puis en décision. Il structure conceptuellement le passage de l’information brute à l’action stratégique.","x":-440,"y":-450,"width":422,"height":260,"color":"3"},
+		{"id":"3f8cd7856f7ccbd2","type":"text","text":"# 2. La montée en puissance de la culture “data-driven”\nLa culture _data-driven_ correspond à une transformation des pratiques organisationnelles dans laquelle les décisions ne reposent plus sur l’intuition ou la hiérarchie, mais sur l’analyse des données. Elle constitue une condition nécessaire pour exploiter efficacement les données, mais elle n’est pas suffisante sans méthodes rigoureuses.","x":218,"y":-220,"width":422,"height":340,"color":"3"},
+		{"id":"070a45a61d4fc35f","type":"text","text":"# 4. Qualité des données & Biais\nLa pertinence des résultats dépend fortement de la qualité des données et des choix méthodologiques. Des données biaisées, mal collectées ou mal interprétées peuvent conduire à des conclusions erronées, même avec des outils statistiques sophistiqués.","x":1200,"y":-450,"width":422,"height":291,"color":"3"},
+		{"id":"274b91074a5d8eea","type":"text","text":"# 6.Décision stratégique éclairée\nLa décision stratégique éclairée est l’aboutissement du processus. Elle repose sur une analyse rigoureuse des données, une compréhension des limites méthodologiques et une prise en compte des enjeux éthiques. La statistique ne remplace pas le décideur, mais l’aide à prendre des décisions plus rationnelles et justifiées.","x":640,"y":520,"width":530,"height":240,"color":"3"},
+		{"id":"6bca5ff5a6be64ad","type":"text","text":"# 📄 1. Infobésité & Incertitude\n**L’augmentation massive du volume de données ne garantit pas une meilleure compréhension des phénomènes économiques. Au contraire, l’excès d’informations peut créer de la confusion et accroître l’incertitude décisionnelle. Les organisations font face non pas à un manque de données, mais à une difficulté à identifier les informations réellement pertinentes.**","x":-1000,"y":40,"width":840,"height":209,"color":"1"},
+		{"id":"ce7461a5c1017e16","type":"file","file":"img/DIKW Pyramid.png","x":-580,"y":-1000,"width":563,"height":320},
+		{"id":"d1df9d288b1b60b2","type":"text","text":"# 3. Méthodes statistiques & économétriques\nLes méthodes statistiques et économétriques permettent de structurer l’analyse des données, de tester des hypothèses et d’identifier des relations significatives, voire causales. Elles constituent le cœur méthodologique du projet et assurent la fiabilité scientifique des résultats.\n","x":609,"y":-730,"width":462,"height":280,"color":"3"},
+		{"id":"620efb9d13d93efb","type":"text","text":"# 📄 5.Éthique & Responsabilité\nL’utilisation des données et des algorithmes soulève des enjeux éthiques majeurs : transparence des modèles, respect de la vie privée, équité des décisions. La décision statistique ne peut être uniquement optimisée économiquement ; elle doit également être socialement et moralement responsable.","x":990,"y":80,"width":420,"height":220,"color":"#1e00ff"},
+		{"id":"50c6bb13b738d3d6","type":"file","file":"img/Pasted image 20251223110534.png","x":300,"y":-1248,"width":400,"height":400},
+		{"id":"7560d1d9cec6754e","type":"file","file":"img/Student T-test.png","x":804,"y":-1223,"width":396,"height":221},
+		{"id":"727e909a3c8cde95","type":"file","file":"img/Pasted image 20251223111122.png","x":1760,"y":-981,"width":400,"height":301}
+	],
+	"edges":[
+		{"id":"68912a98ea3a4b5b","fromNode":"3f8cd7856f7ccbd2","fromSide":"top","toNode":"d1df9d288b1b60b2","toSide":"bottom"},
+		{"id":"024b951a047dc994","fromNode":"d1df9d288b1b60b2","fromSide":"right","toNode":"070a45a61d4fc35f","toSide":"top"},
+		{"id":"fd2581534247891f","fromNode":"070a45a61d4fc35f","fromSide":"bottom","toNode":"620efb9d13d93efb","toSide":"top"},
+		{"id":"f466abc1b33a0b78","fromNode":"6bca5ff5a6be64ad","fromSide":"top","toNode":"c028961cd8262212","toSide":"left"},
+		{"id":"ba0a8623c5e362ba","fromNode":"c028961cd8262212","fromSide":"right","toNode":"3f8cd7856f7ccbd2","toSide":"left"},
+		{"id":"8c4ba4e3165307ae","fromNode":"620efb9d13d93efb","fromSide":"bottom","toNode":"274b91074a5d8eea","toSide":"top"},
+		{"id":"b696defc3124ccb3","fromNode":"c028961cd8262212","fromSide":"top","toNode":"ce7461a5c1017e16","toSide":"bottom"},
+		{"id":"99ba55db2043adcb","fromNode":"d1df9d288b1b60b2","fromSide":"top","toNode":"7560d1d9cec6754e","toSide":"bottom"},
+		{"id":"3b765f6599cbbdc3","fromNode":"d1df9d288b1b60b2","fromSide":"top","toNode":"50c6bb13b738d3d6","toSide":"bottom"},
+		{"id":"4f6ef8ab5fd575ad","fromNode":"070a45a61d4fc35f","fromSide":"right","toNode":"727e909a3c8cde95","toSide":"bottom"}
+	]
+}

@@ -1,0 +1,9 @@
+<div style="background: linear-gradient(90deg, #4b6cb7 0%, #182848 100%); padding: 20px; border-radius: 12px; margin-bottom: 20px; box-shadow: 0 8px 20px rgba(0,0,0,0.15); color: white;"> <h1 style="margin: 0; font-size: 1.8em; text-shadow: 0 2px 4px rgba(0,0,0,0.3);">⏳ Séries Temporelles (Time Series)</h1> <p style="margin: 5px 0 0 0; font-style: italic; opacity: 0.9;">L'analyse de l'évolution dans le temps.</p> </div>
+
+<div style="padding: 20px; border: 1px solid #E0E0E0; border-radius: 10px; background: #FFFFFF; color: #333;">
+
+<h3 style="color: #182848; margin-top: 0; border-bottom: 2px solid #F0F0F0; padding-bottom: 5px;">Définition</h3> <p style="text-align: justify;"> Une <strong>série temporelle</strong> est une suite d'observations d'une variable prises séquentiellement dans le temps (ex: cours de bourse quotidien, PIB annuel). Contrairement aux données en coupe (cross-section), l'ordre des données est crucial. </p>
+
+<div style="margin-top: 20px; background: #E8EAF6; padding: 15px; border-radius: 8px; border-left: 4px solid #3F51B5;"> <h4 style="margin: 0 0 10px 0; color: #1A237E;">📌 Composantes Clés</h4> <ul style="margin: 0; padding-left: 20px; color: #333;"> <li><strong>Tendance (Trend) :</strong> Mouvement de fond à long terme (ex: Hausse continue de la population).</li> <li><strong>Saisonnalité :</strong> Fluctuations périodiques (ex: Ventes de glaces en été).</li> <li><strong>Bruit Blanc (White Noise) :</strong> Partie aléatoire et imprévisible ($\epsilon_t$).</li> </ul> </div>
+
+<h3 style="color: #182848; margin-top: 20px; border-bottom: 2px solid #F0F0F0; padding-bottom: 5px;">Application (Annecy vs Limoges)</h3> <p>Dans notre projet, nous comparons les séries temporelles démographiques de deux villes. L'analyse révèle une <strong>rupture de tendance</strong> structurelle : Annecy bénéficie d'une dynamique exponentielle (effet frontalier) alors que Limoges stagne.</p> </div>

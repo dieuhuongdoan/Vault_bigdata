@@ -1,0 +1,9 @@
+<div style="background: linear-gradient(90deg, #0052D4 0%, #4364F7 100%); padding: 20px; border-radius: 12px; margin-bottom: 20px; box-shadow: 0 8px 20px rgba(0,0,0,0.15); color: white;"> <h1 style="margin: 0; font-size: 1.8em; text-shadow: 0 2px 4px rgba(0,0,0,0.3);">🇪🇺 RGPD (GDPR)</h1> <p style="margin: 5px 0 0 0; font-style: italic; opacity: 0.9;">Règlement Général sur la Protection des Données</p> </div>
+
+<div style="padding: 20px; border: 1px solid #E0E0E0; border-radius: 10px; background: #FFFFFF; color: #333;">
+
+<h3 style="color: #0052D4; margin-top: 0; border-bottom: 2px solid #F0F0F0; padding-bottom: 5px;">Définition</h3> <p style="text-align: justify;"> Le <strong>RGPD</strong> est un règlement de l'Union Européenne (mis en œuvre en 2018) qui encadre le traitement des données personnelles. Il redonne aux citoyens le contrôle sur leurs données et impose des obligations strictes aux entreprises.</p>
+
+<div style="margin-top: 20px; background: #E3F2FD; padding: 15px; border-radius: 8px; border-left: 4px solid #1565C0;"> <h4 style="margin: 0 0 10px 0; color: #0D47A1;">🔑 Les 3 Piliers pour l'Analyste</h4> <ul style="margin: 0; padding-left: 20px; color: #333;"> <li><strong>Consentement :</strong> L'utilisateur doit dire "Oui" explicitement (Opt-in) avant toute collecte.</li> <li><strong>Minimisation :</strong> Ne collecter que les données <em>strictement nécessaires</em> à l'objectif final.</li> <li><strong>Droit à l'oubli :</strong> L'utilisateur peut demander la suppression totale de ses données.</li> </ul> </div>
+
+<h3 style="color: #0052D4; margin-top: 20px; border-bottom: 2px solid #F0F0F0; padding-bottom: 5px;">Impact Stratégique</h3> <p>Le RGPD n'est pas qu'une contrainte légale, c'est un standard de qualité. Une base de données conforme RGPD est souvent plus propre, plus active et plus engagée ("Quality over Quantity").</p> </div>

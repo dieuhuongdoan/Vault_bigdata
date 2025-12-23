@@ -1,0 +1,1 @@
+> **Salanié, Julien.** _Cours d’économétrie – Licence 3_. Université Jean Monnet de Saint-Étienne, support de cours, septembre 2022, année universitaire 2025–2026.
